@@ -43,7 +43,6 @@ public class CentroCopias {
     //Liberar las máquinas cuando queden libres y notificar al resto de estudiantes
     public synchronized void liberarMaquina(int numMaquina, int idEstudiante) {
         maquinas [numMaquina] = true;
-        System.out.println("Estudiante " + idEstudiante  + " termina y libera máquina " + (numMaquina + 1));
         notifyAll();
     }
 
